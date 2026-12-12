@@ -143,8 +143,8 @@
    "記述は「答えの型」を決めておく",
    "新しい問題集には手を出さない"
   ],
-  "status": "pending",
-  "question": "判断済み（A）。公開作業はChrome未接続のため未完了：次回実行で WW6kM7IDx-8 を公開に変更→コメント固定→status=published にする。",
+  "status": "published",
+  "question": null,
   "youtube_url": "https://youtube.com/shorts/WW6kM7IDx-8",
   "decision": "12/12 ユーザー判断A：12/06動画をそのまま公開する（新記事ncbfc79464c67は次回以降）"
  }
