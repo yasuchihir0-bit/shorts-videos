@@ -170,6 +170,7 @@
   ],
   "status": "made",
   "question": null,
-  "youtube_url": null
+  "youtube_url": null,
+  "note": "12/20 YouTube未投稿：Claude in Chromeに接続できず（内蔵ブラウザはYouTube未ログイン）。次回実行では新しい動画を作らず、まずこの動画（videos/20261220.*）を投稿する"
  }
 ]
