@@ -168,9 +168,9 @@
    "ステップ2：解く前に「時間の設計図」を作る",
    "ステップ3：「飛ばす問題」の判断ルールを決めておく"
   ],
-  "status": "made",
+  "status": "published",
   "question": null,
-  "youtube_url": null,
-  "note": "12/20 YouTube未投稿：Claude in Chromeに接続できず（内蔵ブラウザはYouTube未ログイン）。次回実行では新しい動画を作らず、まずこの動画（videos/20261220.*）を投稿する"
+  "youtube_url": "https://youtube.com/shorts/o1Y7nAmXy8A",
+  "note": "12/20 Chrome未接続で未投稿 → 12/23 内蔵ブラウザ（ちひろ名義でログイン済み）から公開"
  }
 ]
