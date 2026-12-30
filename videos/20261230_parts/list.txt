@@ -1,0 +1,6 @@
+file '/home/claude/shorts-videos/videos/20261230_parts/s0.mp4'
+file '/home/claude/shorts-videos/videos/20261230_parts/s1.mp4'
+file '/home/claude/shorts-videos/videos/20261230_parts/s2.mp4'
+file '/home/claude/shorts-videos/videos/20261230_parts/s3.mp4'
+file '/home/claude/shorts-videos/videos/20261230_parts/s4.mp4'
+file '/home/claude/shorts-videos/videos/20261230_parts/s5.mp4'
